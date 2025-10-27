@@ -1,0 +1,18 @@
+#bg1{
+    background: url('https://www.workitdaily.com/media-library/job-applicant-answers-most-common-interview-questions.jpg?id=20579706&width=1200&height=800&quality=85&coordinates=0%2C0%2C0%2C1');
+    height: 600px;
+    width:100%;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: top;
+}
+.innerBox{
+    background-color: rgba(245, 245, 220, 0.411);
+}
+#bg2{
+    background: url('https://s7d9.scene7.com/is/image/shrm/iStock-1329328971_cstu6m?ts=1739039807649&dpr=off&fmt=png-alpha&bfc=on');
+     height: 500px;
+    width:100%;
+    background-size: cover;
+    background-attachment: fixed;
+}
